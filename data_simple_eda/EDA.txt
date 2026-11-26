@@ -1,0 +1,27 @@
+================================================================================
+TABLE 1: HATE LABEL DISTRIBUTION ACROSS SPLITS
+================================================================================
+Class / Category  Train Samples  Train Words  Valid Samples  Valid Words  Test Samples  Test Words  Total Samples  Total Words  Avg Words/Sample
+         Abusive           1846        25428            395         5279           396        4984           2637        35691             13.53
+  Political Hate            951        17062            204         3746           203        4085           1358        24893             18.33
+         Profane            524         7564            112         1585           113        1418            749        10567             14.11
+  Religious Hate            152         2422             33          453            32         569            217         3444             15.87
+          Sexism             27          529              6          135             6         120             39          784             20.10
+            None            700         8460            150         1482           150        1769           1000        11711             11.71
+           TOTAL           4200        61465            900        12680           900       12945           6000        87090             14.52
+
+================================================================================
+TABLE 2: MARKER CATEGORY DISTRIBUTION ACROSS SPLITS
+================================================================================
+  Class / Category  Train Samples  Train Words  Valid Samples  Valid Words  Test Samples  Test Words  Total Samples  Total Words  Avg Words/Sample
+    DEHUMANIZATION            132         1798             27          319            35         515            194         2632             13.57
+             OTHER             12           75              4           57             2          11             18          143              7.94
+  POLITICAL_ATTACK            988        17436            213         3787           202        3673           1403        24896             17.74
+  PROFANITY_INSULT            703         9112            162         1927           166        2004           1031        13043             12.65
+   SARCASM_MOCKERY             94         1398             23          394            25         346            142         2138             15.06
+     SEXIST_REMARK             33          577              7          166             6         115             46          858             18.65
+     SLUR_IDENTITY           1033        13729            203         2646           211        2730           1447        19105             13.20
+STEREOTYPE_GENERAL             63         1233             12          171             6         151             81         1555             19.20
+ THREAT_INCITEMENT            442         7647             99         1731            97        1631            638        11009             17.26
+              NONE            700         8460            150         1482           150        1769           1000        11711             11.71
+             TOTAL           4200        61465            900        12680           900       12945           6000        87090             14.52
